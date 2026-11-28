@@ -1,3 +1,1 @@
-DATABASE_URL="file:./dev.db"
-<br>
-JWT_SECRET="minha-chave-secreta-jwt"
+Implementei o front-end do projeto iniciado em sala de aula, seguindo as orientações apresentadas durante as aulas.
